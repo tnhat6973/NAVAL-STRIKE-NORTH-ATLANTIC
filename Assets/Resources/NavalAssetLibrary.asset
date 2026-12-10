@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bb0d3105cf950949b550bc4123ef6f7, type: 3}
+  m_Name: NavalAssetLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::NavalStrike.NavalAssetLibrary
+  playerShipPrefab: {fileID: 0}
+  enemyDestroyerPrefab: {fileID: 0}
+  enemyFrigatePrefab: {fileID: 0}
+  submarinePrefab: {fileID: 0}
+  oceanPrefab: {fileID: 0}
+  playerModelScale: {x: 1, y: 1, z: 1}
+  playerModelOffset: {x: 0, y: 0, z: 0}
+  enemyModelScale: {x: 1, y: 1, z: 1}
+  enemyModelOffset: {x: 0, y: 0, z: 0}
+  oceanModelScale: {x: 1, y: 1, z: 1}

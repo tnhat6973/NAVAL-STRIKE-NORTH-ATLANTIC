@@ -1,0 +1,12 @@
+For class report screenshots after Unity opens:
+1 Game starting scene with player warship and water.
+2 Target HUD + radar 2 km.
+3 Thermal white-hot with a hostile target (T or gamepad B).
+4 Missile in flight (weapon 2 then click / RT).
+5 Enemy ship smoking and exploding.
+6 Enemy ship sinking animation.
+7 Mission 5/5 victory.
+8 Model override menu showing selected U Boat prefab.
+9 Unity Hierarchy ships and ocean.
+10 Console showing zero C# errors (after importing and rebuilding).
+Use only real screenshot evidence from an Editor-tested project.
